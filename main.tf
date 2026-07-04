@@ -25,3 +25,4 @@ resource "aws_instance" "app" {
     Environment = terraform.workspace
   }
 }
+# Test GitHub Actions
